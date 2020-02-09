@@ -1,6 +1,6 @@
 The MixColumns operation is, quite frankly, the most complex. You can [read more about the intricacies of the operation here](https://en.wikipedia.org/wiki/Rijndael_MixColumns) but we'll try to keep it as simple as possible in this explanation. At a very high level, each column in the data is replaced by performing two operations on the bytes: multiplication and `XOR`. 
 
-Let's begin the resulting data from the ShiftRows operation; this is the data before performing the MixColumns operation.
+Let's begin with the resulting data from the ShiftRows operation; this is the data before performing the MixColumns operation.
 |||||
 |---|---|---|---|
 |`d4`|`e0`|`b8`|`1e`|
