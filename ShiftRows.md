@@ -4,7 +4,7 @@ The ShiftRows operation is fairly straightforward. The **bytes in each row are s
 * Each byte in **row 2 is shifted 2 places**.
 * Each byte in **row 3 is shifted 3 places**.
 
-Let's begin the resulting data from the SubBytes operation; this is the data before performing the ShiftRows operation.
+Let's begin with the resulting data from the SubBytes operation; this is the data before performing the ShiftRows operation.
 |||||
 |---|---|---|---|
 |`d4`|`e0`|`b8`|`1e`|
