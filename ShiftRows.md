@@ -12,7 +12,7 @@ Let's begin with the resulting data from the SubBytes operation; this is the dat
 |`11`|`98`|`5d`|`52`|
 |`ae`|`f1`|`e5`|`30`|
 
-As explained, the row 0 remains unchanged so we can jump straight to row 1. So we shift each byte in row 1 to the left by 1 place.
+As explained, row 0 remains unchanged so we can jump straight to row 1. So we shift each byte in row 1 to the left by 1 place.
 |||||
 |---|---|---|---|
 |`d4`|`e0`|`b8`|`1e`|
