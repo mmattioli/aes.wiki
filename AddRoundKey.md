@@ -1,6 +1,6 @@
-The AddRoundKey operation is fairly straightforward. You perform an XOR operation on each byte in your data grid with a corresponding byte in the round key grid.
+The AddRoundKey operation is fairly straightforward. You perform an `XOR` operation on each byte in your data grid with a corresponding byte in the round key grid.
 
-Let's begin the resulting data from the MixColumns operation; this is the data before performing the AddRoundKey operation.
+Let's begin with the resulting data from the MixColumns operation; this is the data before performing the AddRoundKey operation.
 |||||
 |---|---|---|---|
 |`04`|`e0`|`48`|`28`|
@@ -8,7 +8,7 @@ Let's begin the resulting data from the MixColumns operation; this is the data b
 |`81`|`19`|`d3`|`26`|
 |`e5`|`9a`|`7a`|`4c`|
 
-Let's assume we have our round key. _**Don't worry, the round key generation process is explained separately.**_
+Let's assume this is our round key for this particular round. _**Don't worry, the round key generation process is explained separately.**_
 |||||
 |---|---|---|---|
 |`a0`|`88`|`23`|`2a`|
@@ -16,7 +16,7 @@ Let's assume we have our round key. _**Don't worry, the round key generation pro
 |`fe`|`2c`|`39`|`76`|
 |`17`|`b1`|`39`|`05`|
 
-Starting with the first column from the data and the round key, **apply an `XOR` operation to each of the bytes in both columns**.
+Starting with the first columns each from the data and the round key, **apply an `XOR` operation to each of the bytes in both columns**.
 * `04 XOR a0` = `a4`
 * `66 XOR fa` = `9c`
 * `81 XOR fe` = `7f`
