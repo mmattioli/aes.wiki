@@ -1,0 +1,1 @@
+The ShiftRows operation is fairly straightforward.
