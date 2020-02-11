@@ -25,7 +25,7 @@ So we take the first column and apply the multiplication and `XOR` operations wh
 |`(1 * d4) XOR (1 * bf) XOR (2 * 5d) XOR (3 * 30)`|
 |`(3 * d4) XOR (1 * bf) XOR (1 * 5d) XOR (2 * 30)`|
 
-Rather than doing the actual math, wouldn't a lookup table be better? There are separate lookup tables that should be used when multiplying by 2 or multiplying by 3 (see below on this page). So **when performing `2 * d4` you look for row `d` (13) and column `4` (4) which is `b3`**. Similarly, **when performing `3 * bf` you look for row `b` (11) and column `f` (16) which is `da`**. Always remember to start from `0` when counting rows and columns!
+Rather than doing the actual math, wouldn't a lookup table be better? There are separate lookup tables that should be used when multiplying by 2 or multiplying by 3 (see below on this page). Looking at the first series of operations, **when performing `2 * d4` you look for row `d` (13) and column `4` (4) which is `b3`**; similarly, **when performing `3 * bf` you look for row `b` (11) and column `f` (16) which is `da`**. Always remember to start from `0` when counting rows and columns in the lookup tables!
 * `2 * d4` = `b3`
 * `3 * bf` = `da`
 * `1 * 5d` = `5d`
@@ -36,7 +36,7 @@ So now we apply the `XOR` operation to yield the first replacement byte.
 b3 XOR da XOR 5d XOR 30 = 04
 ```
 
-We then repeat to replace each byte in the column.
+We then repeat for the remaining 3 sets of operations to replace each byte in the column.
 |||||
 |---|---|---|---|
 |**`04`**|`e0`|`b8`|`1e`|
@@ -51,6 +51,14 @@ We then repeat this again for the remaining columns so that all of the bytes are
 |`66`|`cb`|`f8`|`06`|
 |`81`|`19`|`d3`|`26`|
 |`e5`|`9a`|`7a`|`4c`|
+
+The inverse operation of MixColumns simply uses a different Galois field.
+|||||
+|---|---|---|---|
+|`14`|`11`|`13`|`9`|
+|`9`|`14`|`11`|`13`|
+|`13`|`9`|`14`|`11`|
+|`11`|`13`|`9`|`14`|
 
 ---
 
