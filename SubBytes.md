@@ -1,13 +1,3 @@
-Since we are working with 128-bit data, we can represent **128 bits as 16 bytes**. Those **16 bytes can be visually represented using a 4x4 grid (or "box")** as shown here (where `a` is the input data).
-
-|||||
-|---|---|---|---|
-|`a0,0`|`a0,1`|`a0,2`|`a0,3`|
-|`a1,0`|`a1,1`|`a1,2`|`a1,3`|
-|`a2,0`|`a2,1`|`a2,2`|`a2,3`|
-|`a3,0`|`a3,1`|`a3,2`|`a3,3`|
-
-
 In the SubBytes operation, you must **replace each byte in the grid with one from a [lookup table called the S-Box](https://en.wikipedia.org/wiki/Rijndael_S-box)** (or substitution box). Let's use the following data as an example; assume this is the data you have before performing the SubBytes operation.
 |||||
 |---|---|---|---|
