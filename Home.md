@@ -1,6 +1,6 @@
 # Introduction
 
-Since we are working with 128-bit data, we can represent **128 bits as 16 bytes**. Those **16 bytes can be visually represented using a 4x4 grid** as shown here (where `a` is the input data).
+AES-128 uses a 128-bit secret key, 128-bit plain text, and 128-bit cipher text. Since we are working with 128-bit data, we can represent **128 bits as 16 bytes**. Those **16 bytes can be visually represented using a 4x4 grid** as shown here (where `a` is the input data).
 
 |||||
 |---|---|---|---|
@@ -16,6 +16,8 @@ This is also **sometimes represented as `b0`...`b16`** (representing each of the
 |`b1`|`b5`|`b9`|`b13`|
 |`b2`|`b6`|`b10`|`b14`|
 |`b3`|`b7`|`b11`|`b15`|
+
+Throughout the documentation and the commented designs, the aforementioned representation is used when explaining how operations are performed and data is manipulated.
 
 All of the operations have been documented in this wiki. All synthesizable designs have been commented throughout to help correlate with the documentation on this wiki and help with overall understanding.
 
