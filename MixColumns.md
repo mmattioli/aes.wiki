@@ -58,6 +58,7 @@ We then repeat this again for the remaining columns so that all of the bytes are
 |`e5`|`9a`|`7a`|`4c`|
 
 # Inverse operation
+
 The inverse operation of MixColumns simply uses a different Galois field.
 |||||
 |---|---|---|---|
