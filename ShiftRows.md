@@ -35,3 +35,7 @@ Lastly, we shift each byte in row 3 by 3 places.
 |`bf`|`b4`|`41`|`27`|
 |`5d`|`52`|`11`|`98`|
 |**`30`**|**`ae`**|**`f1`**|**`e5`**|
+
+# Inverse operation
+
+The inverse operation of ShiftRows simply **shifts to the right** (which is the inverse of shifting to the left). The shift amounts are identical to the standard operation (i.e. row 2 is shift 2 places, row 3 is shifted 3 places, etc.).
