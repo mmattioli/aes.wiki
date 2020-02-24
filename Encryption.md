@@ -1,5 +1,5 @@
 AES-128 uses 10 rounds of encryption along with a "pre round" (think of it as round 0 with only a single operation) to encrypt the provided plain text. At a very high level, the entire encryption process can be described as follows:
-* Round 0 performs AddRoundKey on the state
+* Round 0 performs AddRoundKey on the state.
 * Rounds 1 through 9 perform the following operations on the state (in order):
   1. SubBytes
   2. ShiftRows
