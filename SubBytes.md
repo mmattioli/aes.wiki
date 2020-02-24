@@ -29,3 +29,7 @@ We would then continue on until all of the bytes in the grid are replaced.
 |`27`|`bf`|`b4`|`41`|
 |`11`|`98`|`5d`|`52`|
 |`ae`|`f1`|`e5`|`30`|
+
+# Inverse operation
+
+The inverse operation of SubBytes simply uses the inverse S-Box when performing byte substitution.
