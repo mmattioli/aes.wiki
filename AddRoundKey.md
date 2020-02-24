@@ -8,7 +8,7 @@ Let's begin with the resulting data from the MixColumns operation; this is the d
 |`81`|`19`|`d3`|`26`|
 |`e5`|`9a`|`7a`|`4c`|
 
-Let's assume this is our round key for this particular round. _**Don't worry, the round key generation process is explained separately.**_
+Let's assume this is our round key for this particular round. _**If you don't already understand how the round keys are generated, read the [documentation which explains the key schedule](https://github.com/mmattioli/aes/wiki/Key-Schedule).**_
 |||||
 |---|---|---|---|
 |`a0`|`88`|`23`|`2a`|
